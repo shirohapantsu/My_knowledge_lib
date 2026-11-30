@@ -26,7 +26,7 @@
       "cliPath": "",
       "cliPathsByHost": {},
       "enabled": true,
-      "environmentHash": "",
+      "environmentHash": "runtime-input:v1:53965a5d5461a45c6b73f390fb2d15c977787ce901c503d5be22692dbea9bfa9",
       "environmentVariables": "",
       "installationMethodsByHost": {},
       "modelAliases": {},
@@ -357,11 +357,16 @@
   "settingsProvider": "claude",
   "lastSelectedChatModel": null,
   "inlineEditModel": null,
-  "savedProviderModel": {},
-  "savedProviderEffort": {},
+  "savedProviderModel": {
+    "antigravity": "antigravity/gemini-4-neon"
+  },
+  "savedProviderEffort": {
+    "antigravity": "high"
+  },
   "savedProviderServiceTier": {},
   "savedProviderPermissionMode": {
-    "claude": "auto"
+    "claude": "auto",
+    "antigravity": "normal"
   },
   "enableAutoScroll": true,
   "deferMathRenderingDuringStreaming": true,
